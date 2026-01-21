@@ -1,16 +1,81 @@
-# React + Vite
+# 🥪 Les Sandwichs du Docteur - Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une plateforme de commande en ligne moderne pour la sandwicherie locale **"Les Sandwichs du Docteur"**. Cette solution permet aux clients de passer des commandes facilement et offre la possibilité d'intégrer des boutiques tiers à l'avenir.
 
-Currently, two official plugins are available:
+## 🎯 Objectifs
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ✅ Permettre aux clients de consulter le menu et passer des commandes
+- ✅ Gestion simple et intuitive des commandes
+- ✅ Interface utilisateur moderne et responsive
+- 🔄 Architecture extensible pour intégrer des boutiques partenaires
 
-## React Compiler
+## 🛠️ Stack Technologique
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend** : React 18+ avec Vite
+- **Styling** : CSS moderne
+- **Build Tool** : Vite (performances optimales)
+- **Code Quality** : ESLint
 
-## Expanding the ESLint configuration
+## 🚀 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prérequis
+- Node.js 16+ 
+- npm ou yarn
+
+### Étapes
+
+1. **Cloner le dépôt**
+```bash
+git clone https://github.com/theprotagonist3610/les-sandwichs-du-docteur-marketplace-v1.git
+cd les-sandwichs-du-docteur-marketplace-v1
+```
+
+2. **Installer les dépendances**
+```bash
+npm install
+```
+
+3. **Démarrer le serveur de développement**
+```bash
+npm run dev
+```
+
+4. **Accéder à l'application**
+```
+http://localhost:5173
+```
+
+## 📝 Scripts disponibles
+
+- `npm run dev` - Démarre le serveur de développement
+- `npm run build` - Construit la version optimisée pour la production
+- `npm run preview` - Prévisualise la build production en local
+- `npm run lint` - Exécute ESLint pour vérifier le code
+
+## 📁 Structure du projet
+
+```
+src/
+├── App.jsx           # Composant principal
+├── main.jsx          # Point d'entrée
+├── index.css         # Styles globaux
+└── assets/           # Ressources statiques
+```
+
+## 🔮 Roadmap
+
+- [ ] Système d'authentification utilisateur
+- [ ] Panier et gestion des commandes
+- [ ] Paiement en ligne
+- [ ] Système de notation et avis
+- [ ] API pour partenaires (multi-boutiques)
+- [ ] Administration des menus
+- [ ] Notifications de commandes
+
+## 📧 Support
+
+Pour toute question ou suggestion, contactez-nous via GitHub.
+
+## 📄 Licence
+
+À définir
